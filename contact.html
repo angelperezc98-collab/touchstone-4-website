@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twin Cities Animal Rescue | Contact and Interest Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="rescue-logo_c.png" alt="Twin Cities Animal Rescue logo">
+    <p>Twin Cities Animal Rescue</p>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Adoption, Foster, and Volunteer Services</a></li>
+        <li><a href="about.html">About Our Rescue</a></li>
+        <li><a href="contact.html">Volunteer and Foster Interest Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Get Involved with Twin Cities Animal Rescue</h1>
+
+    <section>
+      <h2>Volunteer, Foster, or Adoption Interest Form</h2>
+      <p>Ready to help an animal in need? Complete the form below and our coordinator will follow up within two business days.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact Information</legend>
+
+          <div>
+            <label for="full-name">Full Name (required):</label>
+            <input type="text" id="full-name" name="full_name" required minlength="2">
+          </div>
+
+          <div>
+            <label for="email-address">Email Address (required):</label>
+            <input type="email" id="email-address" name="email_address" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>How Would You Like to Help?</legend>
+
+          <div>
+            <label for="interest-type">Interest Type (required):</label>
+            <select id="interest-type" name="interest_type" required>
+              <option value="">-- Select an option --</option>
+              <option value="volunteer">Volunteer Opportunities</option>
+              <option value="foster">Foster Caregiver Program</option>
+              <option value="adoption">Adoption Information</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="availability">General Availability (required):</label>
+            <input type="text" id="availability" name="availability" placeholder="e.g., Weekends, Tuesday/Thursday evenings" required>
+          </div>
+
+          <div>
+            <label for="pet-experience">Experience with Pets (required):</label>
+            <textarea id="pet-experience" name="pet_experience" rows="4" cols="40" required minlength="10"></textarea>
+          </div>
+
+          <div>
+            <label for="short-message">Short Message or Questions:</label>
+            <textarea id="short-message" name="short_message" rows="4" cols="40"></textarea>
+          </div>
+        </fieldset>
+
+        <button type="submit">Submit Interest Inquiry</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Service Area and Office Hours</h2>
+      <h3>Service Area</h3>
+      <p>We serve residents across the seven-county Minneapolis&ndash;St. Paul metropolitan area, including Hennepin, Ramsey, Dakota, Anoka, Washington, Scott, and Carver counties.</p>
+
+      <h3>Office Hours</h3>
+      <ul>
+        <li><strong>Monday &ndash; Friday:</strong> 10:00 AM &ndash; 6:00 PM</li>
+        <li><strong>Saturday:</strong> 10:00 AM &ndash; 4:00 PM</li>
+        <li><strong>Sunday:</strong> Closed (Foster and Volunteer Appointments Only)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Twin Cities Animal Rescue. Serving the Minneapolis&ndash;St. Paul Metro Area.</p>
+  </footer>
+</body>
+</html>
