@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Twin Cities Animal Rescue | Services and Programs</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,6 +23,20 @@
 
   <main>
     <h1>Adoption, Foster, and Volunteer Programs</h1>
+
+    <section>
+      <h2>Interactive Program Matcher &amp; Saver</h2>
+      <p>Select a way to get involved below to view schedule details and save your preference for the interest form:</p>
+      <p id="saved-program-banner" class="storage-banner" aria-live="polite">No program saved yet. Click a button below to explore and save your interest.</p>
+      <div class="program-buttons">
+        <button type="button" class="program-btn" data-program="volunteer">Explore Volunteer Roles</button>
+        <button type="button" class="program-btn" data-program="foster">Explore Foster Caregiving</button>
+        <button type="button" class="program-btn" data-program="adoption">Explore Pet Adoption</button>
+      </div>
+      <div id="program-details" class="program-details-card" aria-live="polite">
+        <p>Click any program button above to view commitment details and save your choice.</p>
+      </div>
+    </section>
 
     <section>
       <h2>Pet Spotlight</h2>
