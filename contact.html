@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Twin Cities Animal Rescue | Contact and Interest Form</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -26,19 +27,22 @@
     <section>
       <h2>Volunteer, Foster, or Adoption Interest Form</h2>
       <p>Ready to help an animal in need? Complete the form below and our coordinator will follow up within two business days.</p>
+      <p id="storage-status-banner" class="storage-banner" aria-live="polite">Tip: Select a program on the Services page first to pre-fill your interest automatically.</p>
 
-      <form action="#" method="post">
+      <form id="interest-form" action="#" method="post" novalidate>
         <fieldset>
           <legend>Contact Information</legend>
 
           <div>
             <label for="full-name">Full Name (required):</label>
             <input type="text" id="full-name" name="full_name" required minlength="2">
+            <span id="error-full-name" class="error-message" aria-live="polite"></span>
           </div>
 
           <div>
             <label for="email-address">Email Address (required):</label>
             <input type="email" id="email-address" name="email_address" required>
+            <span id="error-email-address" class="error-message" aria-live="polite"></span>
           </div>
         </fieldset>
 
@@ -53,16 +57,19 @@
               <option value="foster">Foster Caregiver Program</option>
               <option value="adoption">Adoption Information</option>
             </select>
+            <span id="error-interest-type" class="error-message" aria-live="polite"></span>
           </div>
 
           <div>
             <label for="availability">General Availability (required):</label>
             <input type="text" id="availability" name="availability" placeholder="e.g., Weekends, Tuesday/Thursday evenings" required>
+            <span id="error-availability" class="error-message" aria-live="polite"></span>
           </div>
 
           <div>
             <label for="pet-experience">Experience with Pets (required):</label>
             <textarea id="pet-experience" name="pet_experience" rows="4" cols="40" required minlength="10"></textarea>
+            <span id="error-pet-experience" class="error-message" aria-live="polite"></span>
           </div>
 
           <div>
@@ -72,6 +79,7 @@
         </fieldset>
 
         <button type="submit">Submit Interest Inquiry</button>
+        <p id="form-submit-feedback" aria-live="polite"></p>
       </form>
     </section>
 
